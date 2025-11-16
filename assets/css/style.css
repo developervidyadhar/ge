@@ -1,0 +1,65 @@
+:root{
+  --red:#db4345;
+  --green:#299760;
+  --black:#111;
+  --bg:#fff;
+  --muted:#6c757d;
+}
+
+html{scroll-behavior:smooth}
+body{background:#fff; color:#111;}
+
+.navbar-blur{
+  background:rgba(255,255,255,.8);
+  backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid rgba(0,0,0,.06);
+}
+.navbar .nav-link{font-weight:500}
+.logo-dot{width:12px;height:12px;border-radius:50%;display:inline-block;background:linear-gradient(135deg,var(--red),var(--green));}
+
+.btn-gradient-red{
+  background-image: linear-gradient(135deg, var(--red), #f25f61);
+  color:#fff;border:0;box-shadow:0 8px 20px rgba(219,67,69,.25);
+}
+.btn-gradient-red:hover{filter:brightness(.95); color:#fff;}
+.btn-gradient-green{
+  background-image: linear-gradient(135deg, var(--green), #4bc58a);
+  color:#fff;border:0;box-shadow:0 8px 20px rgba(41,151,96,.25);
+}
+.btn-gradient-green:hover{filter:brightness(.95); color:#fff;}
+
+.form-glow:focus{
+  border-color:rgba(41,151,96,.35);
+  box-shadow:0 0 0 .25rem rgba(41,151,96,.15);
+}
+
+.lift{transition:transform .25s ease, box-shadow .25s ease}
+.lift:hover{transform:translateY(-4px); box-shadow:0 12px 30px rgba(0,0,0,.08)}
+
+.hero{min-height:72vh; display:flex; align-items:center;}
+.hero-bg{
+  position:absolute; inset:0;
+  background:
+    radial-gradient(1000px 600px at -10% -10%, rgba(219,67,69,.15), transparent 60%),
+    radial-gradient(1000px 600px at 110% 110%, rgba(41,151,96,.15), transparent 60%),
+    linear-gradient(180deg, #fff, #fafafa);
+}
+.text-accent{color:var(--red)}
+.text-accent-2{color:var(--green)}
+.hero-jar{width:100%; border-radius:24px; box-shadow:0 20px 60px rgba(0,0,0,.12)}
+
+.animate-float{animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+
+.animate-fade-up{opacity:0; transform:translateY(10px); animation:fadeUp .8s ease forwards}
+.animate-fade-up.delay-1{animation-delay:.15s}
+.animate-fade-up.delay-2{animation-delay:.3s}
+@keyframes fadeUp{to{opacity:1; transform:translateY(0)}}
+
+/* Cards & sections */
+.card img{object-fit:cover; height:190px}
+.footer a{text-decoration:none}
+.footer a:hover{text-decoration:underline}
+
+/* Offcanvas shadow */
+.offcanvas{box-shadow:0 0 40px rgba(0,0,0,.1)}
